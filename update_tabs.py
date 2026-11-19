@@ -46,6 +46,8 @@ for tab in tabs:
     # Better approach with regex
     import re
     
+import utils.transport
+import utils.session
     content = re.sub(
         r'(return \(\n\s*<div className="space-y-\d+">\n)',
         rf'\1      <ProposedChangesReview projectId={{projectId}} section="{section_name}" data={{data?.data}} />\n',
